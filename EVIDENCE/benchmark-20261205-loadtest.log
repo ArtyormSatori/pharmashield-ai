@@ -1,0 +1,60 @@
+
+=======================================================
+  PHARMASHIELD AI - CLINICAL INTERACTION BENCHMARK     
+  Evaluating 36 verified clinical drug pairs...     
+=======================================================
+
+[PASS] warfarin        + amiodarone      | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.18ms)
+[PASS] warfarin        + aspirin         | Expected: SEVERE         | Predicted: SEVERE         (0.12ms)
+[PASS] warfarin        + ibuprofen       | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.10ms)
+[PASS] warfarin        + fluconazole     | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.08ms)
+[PASS] clopidogrel     + omeprazole      | Expected: SEVERE         | Predicted: SEVERE         (1.93ms)
+[PASS] sertraline      + tramadol        | Expected: SEVERE         | Predicted: SEVERE         (0.12ms)
+[PASS] sertraline      + linezolid       | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (1.00ms)
+[PASS] fluoxetine      + phenelzine      | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.10ms)
+[PASS] amiodarone      + azithromycin    | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.08ms)
+[PASS] citalopram      + haloperidol     | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.11ms)
+[PASS] atorvastatin    + clarithromycin  | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.09ms)
+[PASS] simvastatin     + amiodarone      | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.07ms)
+[PASS] lisinopril      + spironolactone  | Expected: SEVERE         | Predicted: SEVERE         (0.06ms)
+[PASS] oxycodone       + alprazolam      | Expected: CONTRAINDICATED | Predicted: CONTRAINDICATED (0.07ms)
+[PASS] diazepam        + tramadol        | Expected: SEVERE         | Predicted: SEVERE         (0.08ms)
+[PASS] amiodarone      + digoxin         | Expected: SEVERE         | Predicted: SEVERE         (0.06ms)
+[PASS] rifampin        + warfarin        | Expected: SEVERE         | Predicted: SEVERE         (0.06ms)
+[PASS] ciprofloxacin   + theophylline    | Expected: SEVERE         | Predicted: SEVERE         (0.65ms)
+[PASS] metformin       + ciprofloxacin   | Expected: MODERATE       | Predicted: MODERATE       (0.15ms)
+[PASS] diltiazem       + atorvastatin    | Expected: MODERATE       | Predicted: MODERATE       (0.10ms)
+[PASS] verapamil       + simvastatin     | Expected: MODERATE       | Predicted: MODERATE       (0.09ms)
+[PASS] sertraline      + metoprolol      | Expected: MODERATE       | Predicted: MODERATE       (0.34ms)
+[PASS] fluoxetine      + metoprolol      | Expected: MODERATE       | Predicted: MODERATE       (0.10ms)
+[PASS] omeprazole      + diazepam        | Expected: MODERATE       | Predicted: MODERATE       (0.08ms)
+[PASS] ciprofloxacin   + zolpidem        | Expected: MODERATE       | Predicted: MODERATE       (0.08ms)
+[PASS] amlodipine      + simvastatin     | Expected: MODERATE       | Predicted: MODERATE       (0.07ms)
+[PASS] atorvastatin    + metformin       | Expected: SAFE           | Predicted: SAFE           (0.06ms)
+[PASS] lisinopril      + metformin       | Expected: SAFE           | Predicted: SAFE           (0.06ms)
+[PASS] amlodipine      + metformin       | Expected: SAFE           | Predicted: SAFE           (0.05ms)
+[PASS] acetaminophen   + amoxicillin     | Expected: SAFE           | Predicted: SAFE           (0.05ms)
+[PASS] pantoprazole    + clopidogrel     | Expected: SAFE           | Predicted: SAFE           (0.06ms)
+[PASS] rosuvastatin    + clarithromycin  | Expected: SAFE           | Predicted: SAFE           (0.06ms)
+[PASS] acetaminophen   + lisinopril      | Expected: SAFE           | Predicted: SAFE           (0.05ms)
+[PASS] losartan        + amlodipine      | Expected: SAFE           | Predicted: SAFE           (0.06ms)
+[PASS] acetaminophen   + atorvastatin    | Expected: SAFE           | Predicted: SAFE           (0.05ms)
+[PASS] metformin       + pantoprazole    | Expected: SAFE           | Predicted: SAFE           (0.05ms)
+
+-------------------------------------------------------
+BENCHMARK SUMMARY METRICS:
+  Total Test Cases:            36
+  True Positives (Alerts):     26
+  True Negatives (Safe):       10
+  False Positives:             0
+  False Negatives:             0
+  Sensitivity (Recall):        100.00%
+  Specificity:                 100.00%
+  Precision:                   100.00%
+  F1-Score:                    100.00%
+  Binary Detection Accuracy:   100.00%
+  Exact Severity Grade Acc:    100.00%
+  Mean Evaluation Latency:     0.181 ms
+-------------------------------------------------------
+
+Results successfully saved to /home/adminis/hackathon-builds/pharmashield-ai/BENCHMARK_RESULTS.json
